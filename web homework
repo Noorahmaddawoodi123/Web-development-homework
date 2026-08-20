@@ -1,0 +1,103 @@
+
+// Part A homework
+<?php
+
+//  We define a class named 'Student' which acts as a blueprint
+class Student
+{
+    //  We create a method (function inside a class) called sayHello
+    function sayHello()
+    {
+        // This method just prints a simple greeting message
+        echo "Hello! I am a student.";
+    }
+}
+
+// We create an object named '$student1' from the Student class
+$student1 = new Student();
+
+//  We call the sayHello() method using the object
+$student1->sayHello();
+?>
+
+
+// part B homework
+
+<?php
+
+class Student
+{
+    //  We declare public properties to hold the student's data
+    public $name;
+    public $studentId;
+    public $department;
+
+    //  The constructor runs automatically when a new object is created
+    function __construct($name, $studentId, $department)
+    {
+        //  We use '$this' to assign the incoming values to the class properties
+        $this->name = $name;
+        $this->studentId = $studentId;
+        $this->department = $department;
+    }
+
+    //  We create a method to display all the information of the student
+    function showInfo()
+    {
+        echo "Name: " . $this->name . "<br>";
+        echo "Student ID: " . $this->studentId . "<br>";
+        echo "Department: " . $this->department . "<br>";
+    }
+}
+
+//  We create the first object '$student1' and pass Ahmad's data into the constructor
+$student1 = new Student("Ahmad", 1001, "Computer Science");
+
+// We call the showInfo() method to print Ahmad's details
+$student1->showInfo();
+
+?>
+
+// part C
+<?php
+
+class Student
+{
+    //  Class properties to store student data
+    public $name;
+    public $studentId;
+    public $department;
+
+    //  Constructor to initialize the properties
+    function __construct($name, $studentId, $department)
+    {
+        $this->name = $name;
+        $this->studentId = $studentId;
+        $this->department = $department;
+    }
+
+    //  Method to print the student information
+    function showInfo()
+    {
+        echo "Name: " . $this->name . "<br>";
+        echo "Student ID: " . $this->studentId . "<br>";
+        echo "Department: " . $this->department . "<br><br>";
+    }
+}
+
+//  Creating the first student object (Ahmad)
+$student1 = new Student("Ahmad", 1001, "Computer Science");
+$student1->showInfo(); // Printing Ahmad's info
+
+
+//  Creating the second student object (Sara) as required in Part C
+$student2 = new Student("Sara", 1002, "Information Systems");
+$student2->showInfo(); // Printing Sara's info
+
+?>
+
+// question 1: How many classes did you create?
+// answer: I created only one class named Student.
+
+// quetion 2: How many objects did you create?
+// answer: I created two objects from the Student class: $student1 and $student2.
